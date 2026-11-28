@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Domain Başlık Ayarları -->
+    <title>Burak Bulut - Resmi Websitesi</title>
+    <meta name="description" content="Burak Bulut Resmi Web Sitesi. En yeni şarkılar, video klipler, konser takvimi ve resmi menajerlik & konser organizasyon iletişim bilgileri.">
+    <meta name="keywords" content="Burak Bulut, Burak Bulut Resmi Websitesi, Burak Bulut şarkıları, Burak Bulut konser, Burak Bulut menajeri, Murat Doyran, Ah Be Manolya, Kehribar, Sevmedim Deme">
+    <meta name="author" content="Burak Bulut Official">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Sosyal Medya Paylaşım Kartı -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Burak Bulut - Resmi Websitesi">
+    <meta property="og:description" content="Milyonlara ulaşan hit şarkıları ve sahne enerjisiyle Burak Bulut'un resmi dijital platformu.">
+    <meta property="og:image" content="burak-bulut.jpg">
+
+    <!-- Google Schema.org Sanatçı Yapısal Verisi -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicGroup",
+      "name": "Burak Bulut",
+      "genre": ["Türkçe Pop", "Arabesk Pop", "Fantezi"],
+      "image": "burak-bulut.jpg",
+      "sameAs": [
+        "https://instagram.com",
+        "https://youtube.com",
+        "https://spotify.com"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+90-532-393-97-53",
+        "email": "doyranmurat@gmail.com",
+        "contactType": "Booking & Management",
+        "name": "Murat Doyran"
+      }
+    }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS & Lucide Icons -->
+    <script src="https://tailwindcss.com"></script>
+    <script src="https://unpkg.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#070709',
+                        surface: '#111116',
+                        gold: '#D4AF37',
+                        amberGlow: '#F59E0B',
+                    },
+                    animation: {
+                        'marquee': 'marquee 28s linear infinite',
+                        'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #070709; color: #F4F4F6; overflow-x: hidden; }
+        .noise-bg {
+            position: fixed; inset: 0; z-index: 50; pointer-events: none; opacity: 0.035;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://w3.org id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #070709; }
+        ::-webkit-scrollbar-thumb { background: #27272A; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
+        .glass-panel {
+            background: rgba(17, 17, 22, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .artist-portrait {
+            filter: contrast(1.12) brightness(0.95);
+            mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+        }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.85s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-500/30 selection:text-amber-200">
+
+    <div class="noise-bg"></div>
+    <div class="fixed top-[-15%] left-[-10%] w-[500px] h-[500px] bg-amber-600/15 rounded-full blur-[140px] pointer-events-none animate-pulse-slow"></div>
+    <div class="fixed bottom-[-15%] right-[-10%] w-[600px] h-[600px] bg-yellow-700/10 rounded-full blur-[160px] pointer-events-none"></div>
+
+    <!-- Üst Navigasyon -->
+    <header class="fixed top-0 w-full z-40 transition-all duration-300 border-b border-white/5 bg-dark/80 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-display font-extrabold text-xl md:text-2xl tracking-wider text-white flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span>
+                BURAK BULUT
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
+                <a href="#hitler" class="hover:text-white transition-colors">Hit Şarkılar</a>
+                <a href="#spotify" class="hover:text-white transition-colors">Diskografi</a>
+                <a href="#sanatci" class="hover:text-white transition-colors">Sanatçı</a>
+                <a href="#menajerlik" class="hover:text-amber-400 transition-colors">Menajerlik & Booking</a>
+            </nav>
+
+            <a href="#menajerlik" class="px-5 py-2.5 rounded-full bg-white text-black font-semibold text-xs md:text-sm tracking-wide hover:bg-amber-400 transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.15)]">
+                Konser & İletişim
+            </a>
+        </div>
+    </header>
+    <!-- HERO SECTION (Sinematik Açılış) -->
+    <section class="relative min-h-screen pt-28 pb-16 flex items-center overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Sol İçerik -->
+            <div class="lg:col-span-7 z-10 space-y-8">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 text-amber-300 text-xs font-semibold tracking-widest uppercase">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Resmi Sanatçı Platformu
+                </div>
+
+                <h1 class="font-display font-extrabold text-5xl sm:text-7xl xl:text-8xl tracking-tight leading-[0.95] text-white">
+                    SAHNENİN <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-yellow-600">
+                        YENİ RUHU.
+                    </span>
+                </h1>
+
+                <p class="text-zinc-400 text-base sm:text-lg max-w-xl leading-relaxed font-light">
+                    Modern arabesk-pop tınıları, milyonların diline pelesenk olan hitleri ve yüksek sahne enerjisiyle <strong class="text-white font-medium">Burak Bulut</strong>'un resmi dijital dünyası.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <button onclick="openVideoModal('xqF40UW9IF8', 'Burak Bulut - Ah Be Manolya')" class="group px-7 py-4 rounded-full bg-gradient-to-r from-amber-400 to-yellow-600 text-black font-bold text-sm tracking-wide flex items-center gap-3 hover:scale-105 transition-all shadow-[0_0_35px_rgba(245,158,11,0.35)]">
+                        <i data-lucide="play" class="w-4 h-4 fill-black"></i>
+                        Son Klibi İzle: Ah Be Manolya
+                    </button>
+
+                    <a href="#menajerlik" class="px-7 py-4 rounded-full glass-panel text-white font-medium text-sm hover:border-amber-400/50 transition-all flex items-center gap-2">
+                        <span>Booking Talebi</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4 text-amber-400"></i>
+                    </a>
+                </div>
+
+                <div class="pt-6 border-t border-white/10 flex flex-wrap items-center gap-6 text-xs text-zinc-400">
+                    <a href="https://spotify.com" target="_blank" class="hover:text-green-400 transition-colors flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-green-500"></span> SPOTIFY
+                    </a>
+                    <a href="https://youtube.com" target="_blank" class="hover:text-red-400 transition-colors flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-red-500"></span> YOUTUBE
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="hover:text-pink-400 transition-colors flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-pink-500"></span> INSTAGRAM (@burakkbulut23)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Sağ Görsel: Sanatçı Portre Kartı -->
+            <div class="lg:col-span-5 relative flex justify-center z-10">
+                <div class="relative w-full max-w-[440px] aspect-[4/5] rounded-3xl overflow-hidden border border-white/15 bg-zinc-900 shadow-[0_25px_70px_rgba(0,0,0,0.9)] group">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-amber-500/20 via-transparent to-transparent z-10 pointer-events-none"></div>
+                    <img src="burak-bulut.jpg" alt="Burak Bulut" class="w-full h-full object-cover object-center artist-portrait group-hover:scale-105 transition-transform duration-700">
+                    
+                    <div class="absolute bottom-6 left-6 right-6 z-20 glass-panel p-4 rounded-2xl flex items-center justify-between">
+                        <div>
+                            <p class="text-[10px] uppercase tracking-[0.25em] text-amber-400 font-semibold">Official Artist</p>
+                            <p class="font-display font-bold text-lg text-white">BURAK BULUT</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-amber-400/10 border border-amber-400/30 flex items-center justify-center text-amber-400">
+                            <i data-lucide="disc-3" class="w-5 h-5 animate-spin" style="animation-duration: 8s;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Kayan Hit Şarkılar Şeridi -->
+    <div class="py-5 border-y border-white/10 bg-surface/80 overflow-hidden select-none">
+        <div class="flex whitespace-nowrap animate-marquee font-display font-bold text-xl md:text-2xl tracking-widest text-zinc-500 uppercase">
+            <span class="mx-6 text-white">BURAK BULUT</span> •
+            <span class="mx-6">AH BE MANOLYA</span> •
+            <span class="mx-6 text-amber-400">KEHRİBAR</span> •
+            <span class="mx-6">SEVMEDİM DEME</span> •
+            <span class="mx-6 text-white">İÇİME ATA ATA</span> •
+            <span class="mx-6">CANO</span> •
+            <span class="mx-6 text-amber-400">NABIZ</span> •
+            <span class="mx-6 text-white">BURAK BULUT</span> •
+            <span class="mx-6">AH BE MANOLYA</span> •
+            <span class="mx-6 text-amber-400">KEHRİBAR</span> •
+            <span class="mx-6">SEVMEDİM DEME</span> •
+            <span class="mx-6 text-white">İÇİME ATA ATA</span> •
+            <span class="mx-6">CANO</span> •
+            <span class="mx-6 text-amber-400">NABIZ</span> •
+        </div>
+    </div>
+
+    <!-- HİT ŞARKILAR & KLİP VİTRİNİ -->
+    <section id="hitler" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 reveal">
+            <div>
+                <span class="text-amber-400 text-xs font-bold tracking-[0.25em] uppercase">Seçilmiş Eserler</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-5xl text-white mt-2">Öne Çıkan Hit Şarkılar</h2>
+            </div>
+            <p class="text-zinc-400 text-sm mt-4 md:mt-0 max-w-md">
+                Klipleri siteden ayrılmadan yüksek kalitede izlemek için eserlerin üzerine tıklayın.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7 reveal">
+            <!-- Şarkı 1 -->
+            <div onclick="openVideoModal('xqF40UW9IF8', 'Burak Bulut - Ah Be Manolya')" class="group cursor-pointer glass-panel rounded-2xl overflow-hidden hover:border-amber-400/50 transition-all duration-300">
+                <div class="relative aspect-video overflow-hidden bg-zinc-900">
+                    <img src="https://youtube.com" alt="Ah Be Manolya" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-14 h-14 rounded-full bg-amber-400 text-black flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                            <i data-lucide="play" class="w-6 h-6 fill-black ml-0.5"></i>
+                        </div>
+                    </div>
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] font-bold text-amber-400 uppercase tracking-wider">Yeni Hit</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-zinc-400 uppercase tracking-wider">Burak Bulut • Solo</p>
+                    <h3 class="font-display font-bold text-xl text-white mt-1 group-hover:text-amber-400 transition-colors">Ah Be Manolya</h3>
+                </div>
+            </div>
+
+            <!-- Şarkı 2 -->
+            <div onclick="openVideoModal('rbjAilk31Sg', 'Kurtuluş Kuş & Burak Bulut - Sevmedim Deme')" class="group cursor-pointer glass-panel rounded-2xl overflow-hidden hover:border-amber-400/50 transition-all duration-300">
+                <div class="relative aspect-video overflow-hidden bg-zinc-900">
+                    <img src="https://youtube.com" alt="Sevmedim Deme" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-14 h-14 rounded-full bg-white text-black group-hover:bg-amber-400 flex items-center justify-center shadow-lg group-hover:scale-110 transition-all">
+                            <i data-lucide="play" class="w-6 h-6 fill-black ml-0.5"></i>
+                        </div>
+                    </div>
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] font-bold text-white uppercase tracking-wider">Klasik Hit</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-zinc-400 uppercase tracking-wider">Kurtuluş Kuş & Burak Bulut</p>
+                    <h3 class="font-display font-bold text-xl text-white mt-1 group-hover:text-amber-400 transition-colors">Sevmedim Deme</h3>
+                </div>
+            </div>
+
+            <!-- Şarkı 3 -->
+            <div onclick="openVideoModal('1aOTsDvuY5o', 'Burak Bulut & Ebru Yaşar & Kurtuluş Kuş - İçime Ata Ata')" class="group cursor-pointer glass-panel rounded-2xl overflow-hidden hover:border-amber-400/50 transition-all duration-300">
+                <div class="relative aspect-video overflow-hidden bg-zinc-900">
+                    <img src="https://youtube.com" alt="İçime Ata Ata" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-14 h-14 rounded-full bg-white text-black group-hover:bg-amber-400 flex items-center justify-center shadow-lg group-hover:scale-110 transition-all">
+                            <i data-lucide="play" class="w-6 h-6 fill-black ml-0.5"></i>
+                        </div>
+                    </div>
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] font-bold text-white uppercase tracking-wider">Düet</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-zinc-400 uppercase tracking-wider">Burak Bulut, Ebru Yaşar, Kurtuluş Kuş</p>
+                    <h3 class="font-display font-bold text-xl text-white mt-1 group-hover:text-amber-400 transition-colors">İçime Ata Ata</h3>
+                </div>
+            </div>
+            <!-- Şarkı 4 -->
+            <div onclick="openVideoModal('ZYFZwIhiJ-U', 'Burak Bulut - Cano')" class="group cursor-pointer glass-panel rounded-2xl overflow-hidden hover:border-amber-400/50 transition-all duration-300">
+                <div class="relative aspect-video overflow-hidden bg-zinc-900">
+                    <img src="https://youtube.com" alt="Cano" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-14 h-14 rounded-full bg-white text-black group-hover:bg-amber-400 flex items-center justify-center shadow-lg group-hover:scale-110 transition-all">
+                            <i data-lucide="play" class="w-6 h-6 fill-black ml-0.5"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-zinc-400 uppercase tracking-wider">Burak Bulut • Single</p>
+                    <h3 class="font-display font-bold text-xl text-white mt-1 group-hover:text-amber-400 transition-colors">Cano</h3>
+                </div>
+            </div>
+
+            <!-- Şarkı 5 -->
+            <div onclick="openVideoModal('9BJjEjV2J4M', 'Burak Bulut & Kurtuluş Kuş - Nabız')" class="group cursor-pointer glass-panel rounded-2xl overflow-hidden hover:border-amber-400/50 transition-all duration-300">
+                <div class="relative aspect-video overflow-hidden bg-zinc-900">
+                    <img src="https://youtube.com" alt="Nabız" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-14 h-14 rounded-full bg-white text-black group-hover:bg-amber-400 flex items-center justify-center shadow-lg group-hover:scale-110 transition-all">
+                            <i data-lucide="play" class="w-6 h-6 fill-black ml-0.5"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-xs text-zinc-400 uppercase tracking-wider">Burak Bulut & Kurtuluş Kuş</p>
+                    <h3 class="font-display font-bold text-xl text-white mt-1 group-hover:text-amber-400 transition-colors">Nabız</h3>
+                </div>
+            </div>
+
+            <!-- YouTube Kanalı Kartı -->
+            <a href="https://youtube.com" target="_blank" class="group glass-panel rounded-2xl p-8 flex flex-col justify-between border-dashed border-white/20 hover:border-amber-400 transition-all">
+                <div class="w-12 h-12 rounded-full bg-amber-400/10 text-amber-400 flex items-center justify-center">
+                    <i data-lucide="youtube" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h3 class="font-display font-bold text-2xl text-white group-hover:text-amber-400 transition-colors">Tüm Resmi Klipler</h3>
+                    <p class="text-zinc-400 text-sm mt-2">Burak Bulut resmi YouTube kanalındaki tüm konser kayıtları ve akustik performanslara göz atın.</p>
+                    <span class="inline-flex items-center gap-2 text-amber-400 text-sm font-semibold mt-4">
+                        Kanala Git <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </span>
+                </div>
+            </a>
+        </div>
+    </section>
+    <!-- SPOTIFY ENTEGRASYONU & SANATÇI VİZYONU -->
+    <section id="spotify" class="py-20 bg-surface/60 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center reveal">
+            <div class="lg:col-span-6">
+                <div class="glass-panel p-3 rounded-3xl shadow-2xl">
+                    <iframe style="border-radius:16px" src="https://spotify.com" width="100%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div id="sanatci" class="lg:col-span-6 space-y-6">
+                <span class="text-amber-400 text-xs font-bold tracking-[0.25em] uppercase">Sanatçı Profili</span>
+                <h2 class="font-display font-extrabold text-3xl md:text-5xl text-white leading-tight">
+                    Duyguyu Modern Sound İle Buluşturan Ses.
+                </h2>
+                <p class="text-zinc-300 leading-relaxed font-light text-base">
+                    26 Eylül 1996 doğumlu <strong class="text-white font-medium">Burak Bulut</strong>, kendine özgü vokal rengi ve güçlü söz yazarlığı ile Türk müzik piyasasında kısa sürede kendi ekolünü oluşturdu.
+                </p>
+                <p class="text-zinc-400 leading-relaxed font-light text-sm">
+                    Yayımladığı solo çalışmalar ve Türkiye'nin dev isimleriyle gerçekleştirdiği düetlerle dijital listelerin zirvesine yerleşen sanatçı; Türkiye ve Avrupa genelindeki kapalı gişe konserleriyle dinleyicileriyle buluşmaya devam ediyor.
+                </p>
+
+                <div class="grid grid-cols-2 gap-4 pt-4">
+                    <div class="glass-panel p-5 rounded-2xl">
+                        <p class="text-amber-400 font-display font-bold text-2xl">Türkiye & Avrupa</p>
+                        <p class="text-zinc-400 text-xs mt-1">Kesintisiz Turne & Sahne Performansları</p>
+                    </div>
+                    <div class="glass-panel p-5 rounded-2xl">
+                        <p class="text-white font-display font-bold text-2xl">Söz & Müzik</p>
+                        <p class="text-zinc-400 text-xs mt-1">Özgün Besteler & Modern Düzenlemeler</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- MENAJERLİK & VIP BOOKING MODÜLÜ -->
+    <section id="menajerlik" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="glass-panel rounded-3xl p-8 md:p-14 border border-amber-500/20 relative overflow-hidden reveal">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-amber-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+            <div class="grid lg:grid-cols-12 gap-12 relative z-10">
+                
+                <!-- Sol: Doğrudan Menajer Bilgileri -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="inline-block px-3 py-1 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-400 text-xs font-bold tracking-widest uppercase">
+                        Resmi Menajerlik & Organizasyon
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl md:text-4xl text-white">
+                        Konser, Festival & Marka İş Birlikleri
+                    </h2>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        Burak Bulut sahne organizasyonları, festival katılımları, özel davetler ve kurumsal marka anlaşmaları için resmi menajerlik ofisi ile doğrudan iletişime geçebilirsiniz.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="p-5 rounded-2xl bg-black/50 border border-white/10">
+                            <p class="text-xs text-zinc-400 uppercase tracking-wider">Resmi Menajer</p>
+                            <p class="font-display font-bold text-xl text-white mt-0.5">Murat Doyran</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-black/50 border border-white/10 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-zinc-400 uppercase tracking-wider">Konser İletişim Hattı</p>
+                                <a href="tel:+905323939753" class="font-display font-bold text-lg text-amber-400 hover:underline mt-0.5 block">
+                                    0532 393 97 53
+                                </a>
+                            </div>
+                            <button onclick="copyText('0532 393 97 53', this)" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-amber-400 hover:text-black text-xs font-semibold transition-all flex items-center gap-1.5">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>Kopyala</span>
+                            </button>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-black/50 border border-white/10 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-zinc-400 uppercase tracking-wider">Resmi E-Posta</p>
+                                <a href="mailto:doyranmurat@gmail.com" class="font-medium text-base text-white hover:text-amber-400 transition-colors mt-0.5 block">
+                                    doyranmurat@gmail.com
+                                </a>
+                            </div>
+                            <button onclick="copyText('doyranmurat@gmail.com', this)" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-amber-400 hover:text-black text-xs font-semibold transition-all flex items-center gap-1.5">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>Kopyala</span>
+                            </button>
+                        </div>
+
+                        <a href="https://wa.me." target="_blank" class="w-full py-4 rounded-2xl bg-[#25D366]/15 border border-[#25D366]/40 text-[#25D366] hover:bg-[#25D366] hover:text-black font-bold text-sm flex items-center justify-center gap-2.5 transition-all">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            WhatsApp İş Hattı ile Hızlı İletişim
+                        </a>
+                    </div>
+                </div>
+                <!-- Sağ: Hızlı Booking / Teklif Formu -->
+                <div class="lg:col-span-7 bg-black/40 p-6 md:p-8 rounded-2xl border border-white/10">
+                    <h3 class="font-display font-bold text-xl text-white mb-6">Hızlı Konser / Etkinlik Talep Formu</h3>
+                    <form id="bookingForm" onsubmit="sendBookingRequest(event)" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs text-zinc-400 mb-1.5">Adınız / Kurum Adı *</label>
+                                <input type="text" id="orgName" required placeholder="Örn: X Organizasyon" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white text-sm focus:outline-none focus:border-amber-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-400 mb-1.5">Telefon Numaranız *</label>
+                                <input type="tel" id="orgPhone" required placeholder="05XX XXX XX XX" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white text-sm focus:outline-none focus:border-amber-400">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs text-zinc-400 mb-1.5">Etkinlik Şehri / Mekan *</label>
+                                <input type="text" id="orgCity" required placeholder="Örn: İstanbul / Harbiye" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white text-sm focus:outline-none focus:border-amber-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-zinc-400 mb-1.5">Planlanan Tarih *</label>
+                                <input type="date" id="orgDate" required class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white text-sm focus:outline-none focus:border-amber-400">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs text-zinc-400 mb-1.5">Etkinlik Türü</label>
+                            <select id="orgType" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white text-sm focus:outline-none focus:border-amber-400">
+                                <option value="Konser / Sahne Performansı">Konser / Sahne Performansı</option>
+                                <option value="Festival">Festival</option>
+                                <option value="Kurumsal Etkinlik / Gala">Kurumsal Etkinlik / Gala</option>
+                                <option value="Marka İş Birliği / Reklam">Marka İş Birliği / Reklam</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs text-zinc-400 mb-1.5">Etkinlik Detayları</label>
+                            <textarea id="orgNote" rows="3" placeholder="Kapasite, mekan ve organizasyon detaylarını kısaca belirtiniz..." class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white text-sm focus:outline-none focus:border-amber-400"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-600 text-black font-bold text-sm tracking-wide hover:brightness-110 transition-all flex items-center justify-center gap-2">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            Talebi Menajer Murat Doyran'a İlet
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 py-12 bg-black">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+                <p class="font-display font-extrabold text-xl text-white tracking-wider">BURAK BULUT</p>
+                <p class="text-zinc-500 text-xs mt-1">Resmi Sanatçı Web Sitesi • Menajerlik: Murat Doyran</p>
+            </div>
+
+            <div class="flex items-center gap-5">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-zinc-400 hover:text-white hover:border-amber-400 transition-all">
+                    <i data-lucide="instagram" class="w-4 h-4"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-zinc-400 hover:text-white hover:border-amber-400 transition-all">
+                    <i data-lucide="youtube" class="w-4 h-4"></i>
+                </a>
+                <a href="https://spotify.com" target="_blank" aria-label="Spotify" class="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-zinc-400 hover:text-white hover:border-amber-400 transition-all">
+                    <i data-lucide="music" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <p class="text-zinc-600 text-xs">
+                © 2026 Burak Bulut. Tüm hakları saklıdır.
+            </p>
+        </div>
+    </footer>
+    <!-- SİTE İÇİ VİDEO OYNATICI (MODAL) -->
+    <div id="videoModal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-xl flex items-center justify-center p-4">
+        <div class="relative w-full max-w-4xl bg-surface rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-white/10">
+                <h4 id="modalTitle" class="font-display font-bold text-white text-sm md:text-base">Video Klip</h4>
+                <button onclick="closeVideoModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-red-500 text-white flex items-center justify-center transition-colors">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <div class="aspect-video w-full bg-black">
+                <iframe id="youtubeFrame" class="w-full h-full" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        function reveal() {
+            const reveals = document.querySelectorAll(".reveal");
+            for (let i = 0; i < reveals.length; i++) {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 80) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        function openVideoModal(videoId, title) {
+            const modal = document.getElementById('videoModal');
+            const frame = document.getElementById('youtubeFrame');
+            const modalTitle = document.getElementById('modalTitle');
+            
+            modalTitle.textContent = title;
+            frame.src = `https://youtube.com{videoId}?autoplay=1&rel=0`;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeVideoModal() {
+            const modal = document.getElementById('videoModal');
+            const frame = document.getElementById('youtubeFrame');
+            
+            frame.src = '';
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeVideoModal();
+        });
+
+        function copyText(text, btn) {
+            navigator.clipboard.writeText(text);
+            const span = btn.querySelector('span');
+            const originalText = span.textContent;
+            span.textContent = 'Kopyalandı!';
+            btn.classList.add('bg-amber-400', 'text-black');
+            setTimeout(() => {
+                span.textContent = originalText;
+                btn.classList.remove('bg-amber-400', 'text-black');
+            }, 2000);
+        }
+
+        function sendBookingRequest(e) {
+            e.preventDefault();
+            const name = document.getElementById('orgName').value;
+            const phone = document.getElementById('orgPhone').value;
+            const city = document.getElementById('orgCity').value;
+            const date = document.getElementById('orgDate').value;
+            const type = document.getElementById('orgType').value;
+            const note = document.getElementById('orgNote').value;
+
+            const subject = encodeURIComponent(`Burak Bulut Konser/Organizasyon Talebi - ${city} (${date})`);
+            const body = encodeURIComponent(
+                `Merhaba Murat Bey,\n\nBurak Bulut resmi web sitesi üzerinden yeni bir organizasyon talebi oluşturuldu:\n\n` +
+                `• Kurum / Kişi: ${name}\n` +
+                `• Telefon: ${phone}\n` +
+                `• Şehir / Mekan: ${city}\n` +
+                `• Tarih: ${date}\n` +
+                `• Etkinlik Türü: ${type}\n` +
+                `• Notlar: ${note}\n\nBilgilerinize sunarız.`
+            );
+
+            window.location.href = `mailto:doyranmurat@://gmail.com{subject}&body=${body}`;
+        }
+    </script>
+</body>
+</html>
